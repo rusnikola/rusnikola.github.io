@@ -1,0 +1,208 @@
+- title: "Rethinking Virtual Machine Monitors for Better Security in Clouds."
+  authors: "A K M Fazla Mehrab, Ruslan Nikolaev, and Binoy Ravindran."
+  venue: "27th ACM International Middleware Conference (Middleware '26)"
+  location: "Tarragona, Spain"
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3801927.3858636" }
+    - { label: "Slides", url: "files/redwood-middleware26-slides.pdf" }
+    - { label: "Source Code", url: "https://github.com/ssrg-vt/cloud-hypervisor/tree/redwood" }
+
+- title: "Brief Announcement: Recyclable Optimistic-Traversal Data Structures."
+  authors: "Md Amit Hasan Arovi and Ruslan Nikolaev."
+  venue: "38th ACM Symposium on Parallelism in Algorithms and Architectures (SPAA '26)"
+  location: "London, United Kingdom"
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3816782.3819211" }
+    - { label: "Slides", url: "files/rscot-spaa26-slides.pdf" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/r-scot" }
+
+- title: "Fixing Non-blocking Data Structures for Better Compatibility with Memory Reclamation Schemes."
+  authors: "Md Amit Hasan Arovi and Ruslan Nikolaev."
+  venue: "31st ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming (PPoPP '26)"
+  location: "Sydney, NSW, Australia"
+  badges: [available, reusable, reproduced]
+  links:
+    - { label: "Paper", url: "files/ppopp26.pdf" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/scot" }
+
+- title: "RRR-SMR: Reduce, Reuse, Recycle: Better Methods for Practical Lock-Free Data Structures."
+  authors: "Md Amit Hasan Arovi and Ruslan Nikolaev."
+  venue: "2025 ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI '25)"
+  location: "Seoul, Republic of Korea"
+  badges: [available, reusable]
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3729337" }
+    - { label: "Slides", url: "files/rrr-pldi25-slides.pdf" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/rrr-smr" }
+
+- title: "Scalable and Fault-Tolerant Storage and File System Services with Non-Blocking Synchronization for Private Clouds."
+  authors: "Mincheol Sung, Ruslan Nikolaev, and Binoy Ravindran."
+  venue: "16th ACM Symposium on Cloud Computing (SoCC '25)"
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3772052.3772235" }
+    - { label: "Source Code", url: "https://github.com/ssrg-vt/rumprun-servers" }
+
+- title: "Parsec: Fast, Scalable, and Secure Design with Wait-Free Parallelism."
+  authors: "Ruslan Nikolaev."
+  venue: "16th ACM SIGOPS Asia-Pacific Workshop on Systems (APSys '25)"
+  location: "Seoul, Republic of Korea"
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3725783.3764410" }
+    - { label: "Slides", url: "files/parsec-apsys25-slides.pdf" }
+
+- title: "reInstruct: Toward OS-aware CPU microcode reprogramming."
+  authors: "Yubo Wang, Ruslan Nikolaev, and Binoy Ravindran."
+  venue: "3rd Workshop on Kernel Isolation, Safety and Verification (KISV '25)"
+  location: "Seoul, Republic of Korea"
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3765889.3767043" }
+    - { label: "Slides", url: "files/reinstruct-kisv25-slides.pdf" }
+
+- title: "Joyride: Rethinking Linux's network stack design for better performance, security, and reliability."
+  authors: "Yanlin Du and Ruslan Nikolaev."
+  venue: "3rd Workshop on Kernel Isolation, Safety and Verification (KISV '25)"
+  location: "Seoul, Republic of Korea"
+  links:
+    - { label: "Paper", url: "files/joyride-kisv25.pdf" }
+    - { label: "Slides", url: "files/joyride-kisv25-slides.pdf" }
+
+- title: "Brief Announcement: SCOT: Fix non-blocking data structures, not memory reclamation."
+  authors: "Md Amit Hasan Arovi and Ruslan Nikolaev."
+  venue: "37th ACM Symposium on Parallelism in Algorithms and Architectures (SPAA '25)"
+  location: "Portland, OR"
+  links:
+    - { label: "Paper", url: "files/scot-spaa25.pdf" }
+    - { label: "Full (arXiv) Paper", url: "https://arxiv.org/pdf/2504.06254.pdf" }
+    - { label: "Slides", url: "files/scot-spaa25-slides.pdf" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/scot" }
+
+- title: "A Family of Fast and Memory Efficient Lock- and Wait-Free Reclamation."
+  authors: "Ruslan Nikolaev and Binoy Ravindran."
+  venue: "2024 ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI '24)"
+  location: "Copenhagen, Denmark"
+  badges: [available, reusable]
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3658851" }
+    - { label: "Slides", url: "files/crystalline-pldi24-slides.pdf" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/wfsmr" }
+
+- title: "wCQ: A Fast Wait-Free Queue with Bounded Memory Usage."
+  authors: "Ruslan Nikolaev and Binoy Ravindran."
+  venue: "34th ACM Symposium on Parallelism in Algorithms and Architectures (SPAA '22)"
+  location: "Philadelphia, PA, USA"
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3490148.3538572" }
+    - { label: "Slides", url: "files/wcq-spaa22-slides.pdf" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/wfqueue" }
+
+- title: "POSTER: wCQ: A Fast Wait-Free Queue with Bounded Memory Usage."
+  authors: "Ruslan Nikolaev and Binoy Ravindran."
+  venue: "27th ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming (PPoPP '22)"
+  location: "Seoul, Republic of Korea"
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3503221.3508440" }
+    - { label: "Full (arXiv) Paper", url: "https://arxiv.org/pdf/2201.02179.pdf" }
+    - { label: "Slides", url: "files/wcq-ppopp22-slides.pdf" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/wfqueue" }
+
+- title: "Kite: Lightweight Critical Service Domains."
+  authors: "A K M Fazla Mehrab, Ruslan Nikolaev, and Binoy Ravindran."
+  venue: "17th European Conference on Computer Systems (EuroSys '22)"
+  location: "Rennes, France"
+  badges: [functional, available, reproduced]
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3492321.3519586" }
+    - { label: "Source Code", url: "https://github.com/ssrg-vt/kite" }
+
+- title: "Adelie: Continuous Address Space Layout Re-Randomization for Linux Drivers."
+  authors: "Ruslan Nikolaev, Hassan Nadeem, Cathlyn Stone, and Binoy Ravindran."
+  venue: "27th ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS '22)"
+  location: "Lausanne, Switzerland"
+  badges: [functional, available, reproduced]
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3503222.3507779" }
+    - { label: "Slides", url: "files/adelie-asplos22-slides.pdf" }
+    - { label: "Source Code", url: "https://github.com/adelie-kaslr" }
+
+- title: "Brief Announcement: Crystalline: Fast and Memory Efficient Wait-Free Reclamation."
+  authors: "Ruslan Nikolaev and Binoy Ravindran."
+  venue: "35th International Symposium on Distributed Computing (DISC '21)"
+  location: "Freiburg, Germany"
+  links:
+    - { label: "Paper", url: "https://drops.dagstuhl.de/opus/volltexte/2021/14862/pdf/LIPIcs-DISC-2021-60.pdf" }
+    - { label: "Full (arXiv) Paper", url: "https://arxiv.org/pdf/2108.02763.pdf" }
+    - { label: "Slides", url: "files/crystalline-disc21-slides.pdf" }
+    - { label: "Video", url: "https://www.youtube.com/watch?v=gvColUbXlc0" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/wfsmr" }
+
+- title: "Snapshot-Free, Transparent, and Robust Memory Reclamation for Lock-Free Data Structures."
+  authors: "Ruslan Nikolaev and Binoy Ravindran."
+  venue: "42nd ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI '21)"
+  badges: [functional, available, reusable]
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3453483.3454090" }
+    - { label: "Slides", url: "files/hyaline-pldi21-slides.pdf" }
+    - { label: "Poster", url: "files/hyaline-pldi21-poster.pdf" }
+    - { label: "Video", url: "https://www.pldi21.org/poster_pldi.465.html" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/lfsmr" }
+
+- title: "LibrettOS: A Dynamically Adaptable Multiserver-Library OS."
+  authors: "Ruslan Nikolaev, Mincheol Sung, and Binoy Ravindran."
+  venue: "16th ACM SIGPLAN/SIGOPS International Conference on Virtual Execution Environments (VEE '20)"
+  location: "Lausanne, Switzerland"
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3381052.3381316" }
+    - { label: "Slides", url: "files/librettos-slides.pdf" }
+    - { label: "Video", url: "https://www.youtube.com/watch?v=WbuCNGFHCj4" }
+    - { label: "Source Code", url: "https://github.com/ssrg-vt/librettos-src" }
+    - { label: "Website", url: "https://librettos.org" }
+
+- title: "Universal Wait-Free Memory Reclamation."
+  authors: "Ruslan Nikolaev and Binoy Ravindran."
+  venue: "25th ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming (PPoPP '20)"
+  location: "San Diego, CA, USA"
+  badges: [functional, available, replicated]
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3332466.3374540" }
+    - { label: "Slides", url: "files/wfe-slides.pdf" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/wfe" }
+
+- title: "A Scalable, Portable, and Memory-Efficient Lock-Free FIFO Queue."
+  authors: "Ruslan Nikolaev."
+  venue: "33rd International Symposium on Distributed Computing (DISC '19)"
+  location: "Budapest, Hungary"
+  links:
+    - { label: "Paper", url: "http://drops.dagstuhl.de/opus/volltexte/2019/11335/pdf/LIPIcs-DISC-2019-28.pdf" }
+    - { label: "Slides", url: "files/ringpaper-slides.pdf" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/lfqueue" }
+
+- title: "Brief Announcement: Hyaline: Fast and Transparent Lock-Free Memory Reclamation."
+  authors: "Ruslan Nikolaev and Binoy Ravindran."
+  venue: "38th ACM Symposium on Principles of Distributed Computing (PODC '19)"
+  location: "Toronto, ON, Canada"
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/3293611.3331575" }
+    - { label: "Full (arXiv) Paper", url: "https://arxiv.org/pdf/1905.07903.pdf" }
+    - { label: "Slides", url: "files/hyaline-podc19-slides.pdf" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/lfsmr" }
+
+- title: "VirtuOS: An Operating System with Kernel Virtualization."
+  authors: "Ruslan Nikolaev and Godmar Back."
+  venue: "24th ACM Symposium on Operating Systems Principles (SOSP '13), pp. 116-132"
+  location: "Farmington, PA, USA"
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/pdf/10.1145/2517349.2522719" }
+    - { label: "Slides", url: "files/nikolaev_virtuos_se03_02.pdf" }
+    - { label: "Video", url: "https://dl.acm.org/ft_gateway.cfm?id=2522719&ftid=1416843" }
+    - { label: "Poster", url: "files/virtuos_poster.pdf" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/virtuos" }
+
+- title: "Perfctr-Xen: a framework for performance counter virtualization."
+  authors: "Ruslan Nikolaev and Godmar Back."
+  venue: "7th ACM SIGPLAN/SIGOPS international conference on Virtual Execution Environments (VEE '11), pp. 15-26"
+  location: "Newport Beach, CA, USA"
+  links:
+    - { label: "Paper", url: "files/perfctr-vee11.pdf" }
+    - { label: "Slides", url: "files/perfctr-slides.pdf" }
+    - { label: "Poster", url: "files/perfctr-poster.pdf" }
+    - { label: "Source Code", url: "https://github.com/rusnikola/perfctr-xen" }

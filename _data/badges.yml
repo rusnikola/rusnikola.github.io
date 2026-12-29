@@ -1,0 +1,15 @@
+available:
+  label: "ACM Artifacts Available V1.1"
+  img: "images/artifacts_available_dl.jpg"
+reusable:
+  label: "ACM Artifacts Evaluated Reusable V1.1"
+  img: "images/artifacts_evaluated_reusable_dl.jpg"
+reproduced:
+  label: "ACM Results Reproduced V1.1"
+  img: "images/results_reproduced_dl.jpg"
+functional:
+  label: "ACM Artifacts Evaluated - Functional"
+  img: "images/artifacts_evaluated_functional_dl.jpg"
+replicated:
+  label: "ACM Artifacts Results Replicated"
+  img: "images/results_replicated_dl.jpg"

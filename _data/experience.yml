@@ -1,0 +1,6 @@
+- { org: "Virginia Tech, ECE", url: "https://ece.vt.edu", role: "Research Assistant Professor", years: "2017-2021" }
+- { org: "Pure Storage", url: "https://purestorage.com", role: "Senior Software Engineer", years: "2014-2017" }
+- { org: "Microsoft", url: "https://microsoft.com", role: "Software Engineer", years: "2014" }
+- { org: "VMware", url: "https://vmware.com", role: "Software Engineer (Intern)", years: "Summer 2012" }
+- { org: "Microsoft", url: "https://microsoft.com", role: "Software Engineer (Intern)", years: "Summer 2011" }
+- { org: "ABBYY", url: "https://abbyy.com", role: "Software Engineer", years: "2007" }

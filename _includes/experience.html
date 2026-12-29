@@ -1,0 +1,12 @@
+<section id="experience" class="section card">
+  <h2>Past Work Experience</h2>
+  <ul class="experience-list">
+    {% for job in site.data.experience %}
+    <li>
+      <a href="{{ job.url }}">{{ job.org }}</a>
+      <span class="role">{{ job.role }}</span>
+      <span class="years">{{ job.years }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

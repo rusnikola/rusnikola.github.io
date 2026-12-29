@@ -1,0 +1,69 @@
+- code: "CMPSC 471"
+  title: "Compiler Construction"
+  institution: "Penn State"
+  level: "Undergraduate (required)"
+  terms: "Spring 2027"
+  status: current
+  students: ""
+  description: >-
+    Upcoming course in Spring 2027.
+
+- code: "CMPSC 461"
+  title: "Programming Language Concepts"
+  institution: "Penn State"
+  level: "Undergraduate (required)"
+  terms: "Fall 2026"
+  status: past
+  students: "~130"
+  description: >-
+    Introduced experimental AI-assisted assignments where students compare their own solutions with AI-generated regular expressions, NFA/DFA automata, grammar analyses, and parser generators for functional languages, identifying subtle errors and limitations in the generated results — building both rigorous understanding and the critical reasoning needed to use AI tools effectively and responsibly.
+
+- code: "CMPSC 473"
+  title: "Operating Systems Design & Construction"
+  institution: "Penn State"
+  level: "Undergraduate (required)"
+  terms: "Fall 2021, Fall 2023, Spring 2026"
+  status: past
+  students: "~250 per semester"
+  description: >-
+    A required undegraduate OS course. I introduced a new project, miniOS, to provide students with scaffolded code and debugging support while implementing x86-64 page tables, exploring hardware-enforced privilege levels (user space vs. kernel space), and executing their implementations in virtual machines. Adapted the project infrastructure and debugging capabilities to make complex OS concepts accessible and practical at the undergraduate level.
+
+- code: "CSE 597"
+  title: "OS & Concurrency"
+  institution: "Penn State"
+  level: "Graduate (elective)"
+  terms: "Fall 2025"
+  status: past
+  students: ""
+  description: >-
+    I substantially revised my previous elective course to emphasize concurrency concepts and proposed making it a permanent course (CSE 524), as part of a broader goal of connecting operating systems, concurrency, and security in the curriculum.
+
+- code: "CSE 597"
+  title: "Operating Systems & Virtualization"
+  institution: "Penn State"
+  level: "Graduate (elective)"
+  terms: "Spring 2023, Fall 2024"
+  status: past
+  students: ""
+  description: >-
+    An elective graduate hands-on course I developed and taught, partially based on the ideas previously developed as part of my elective ECE 6504 course at Virginia Tech.
+
+- code: "CSE 511"
+  title: "Operating Systems Design"
+  institution: "Penn State"
+  level: "Graduate (required)"
+  terms: "Fall 2022"
+  status: past
+  students: "~50"
+  description: >-
+    A required graduate-level operating systems course covering core OS concepts and principles. Designed hands-on assignments that engaged students in developing OS components and working with virtual machines, bridging theoretical foundations with practical engineering experience.
+
+- code: "ECE 6504"
+  title: "Advanced Topics in Operating Systems and Virtualization"
+  institution: "Virginia Tech, ECE"
+  level: "Graduate"
+  terms: "Spring 2021"
+  status: past
+  students: ""
+  description: >-
+    Designed and developed a new elective graduate course integrating the theoretical foundations of operating systems, file systems, and virtualization with hands-on exploration of UEFI, symmetric multiprocessing (SMP), and I/O APIC. Combined practical engineering experience with conceptual understanding to equip students to understand broader system design trade-offs.

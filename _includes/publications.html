@@ -1,0 +1,17 @@
+<section id="publications" class="section card">
+  <h2>Publications</h2>
+  <ul class="pubs">
+    {% for pub in site.data.publications %}
+    <li>
+      <span class="pub-title">{{ pub.title }}</span>
+      {{ pub.authors | replace: "Ruslan Nikolaev", "<b><i>Ruslan Nikolaev</i></b>" }}
+      <em>{{ pub.venue }}</em>{% if pub.location %}, {{ pub.location }}{% endif %}.{% if pub.note %} <i>{{ pub.note }}</i>{% endif %}
+      {% if pub.badges %}
+        ({% for b in pub.badges %}<i>{{ site.data.badges[b].label }}</i>
+        <img src="{{ site.data.badges[b].img }}" width="20" height="20" alt="{{ site.data.badges[b].label }}">{% unless forloop.last %}, {% endunless %}{% endfor %})
+      {% endif %}
+      [{% for link in pub.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}]
+    </li>
+    {% endfor %}
+  </ul>
+</section>

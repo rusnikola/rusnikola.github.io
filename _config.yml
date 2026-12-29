@@ -1,0 +1,11 @@
+title: Ruslan Nikolaev
+description: >-
+  Ruslan Nikolaev, Assistant Professor in the Department of Computer
+  Science and Engineering at The Pennsylvania State University. Research:
+  operating systems, concurrency, virtualization, storage.
+url: "https://rusnikola.github.io"
+baseurl: ""
+author: Ruslan Nikolaev
+
+# GitHub Pages builds this automatically; no theme needed.
+plugins: []

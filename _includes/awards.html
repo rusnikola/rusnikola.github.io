@@ -1,0 +1,12 @@
+<section id="awards" class="section card">
+  <h2>Awards</h2>
+  <ul class="pubs">
+    {% for award in site.data.awards %}
+    <li>
+      <span class="pub-title">{{ award.title }}</span>
+      {{ award.description }}{% if award.period %} <span class="award-period">({{ award.period }})</span>{% endif %}
+      [{% for link in award.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}]
+    </li>
+    {% endfor %}
+  </ul>
+</section>

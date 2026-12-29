@@ -1,0 +1,29 @@
+<section id="students" class="section">
+  <h2>Students &amp; Mentees</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Current Students</h3>
+      <ul class="item-list">
+        {% for s in site.data.students.current %}<li>{{ s }}</li>{% endfor %}
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Past Ph.D. Advisees</h3>
+      <ul class="item-list">
+        {% for s in site.data.students.phd %}<li>{{ s }}</li>{% endfor %}
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Past M.S. Advisees</h3>
+      <ul class="item-list">
+        {% for s in site.data.students.ms %}<li>{{ s }}</li>{% endfor %}
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Past Mentees</h3>
+      <ul class="item-list">
+        {% for s in site.data.students.mentees %}<li>{{ s }}</li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
